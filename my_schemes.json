@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "PM-KISAN",
+    "category": "Farmers",
+    "level": "Central",
+    "benefits": "Rs 6,000 per year in three installments of Rs 2,000",
+    "eligibility": "Landholding farmer families",
+    "official_link": "https://pmkisan.gov.in"
+  },
+  {
+    "id": 2,
+    "name": "Ayushman Bharat PM-JAY",
+    "category": "Health",
+    "level": "Central",
+    "benefits": "Health cover of Rs 5 lakh per family per year",
+    "eligibility": "Families listed under SECC data",
+    "official_link": "https://pmjay.gov.in"
+  },
+  {
+    "id": 3,
+    "name": "Sukanya Samriddhi Yojana",
+    "category": "Women and Girls",
+    "level": "Central",
+    "benefits": "Savings account for girl child with higher interest",
+    "eligibility": "Girl child below 10 years of age",
+    "official_link": "https://www.indiapost.gov.in"
+  },
+  {
+    "id": 4,
+    "name": "Atal Pension Yojana",
+    "category": "Pension",
+    "level": "Central",
+    "benefits": "Monthly pension of Rs 1,000 to Rs 5,000 after age 60",
+    "eligibility": "Age 18 to 40 with a bank account",
+    "official_link": "https://www.npscra.nsdl.co.in"
+  },
+  {
+    "id": 5,
+    "name": "PMAY-Gramin",
+    "category": "Housing",
+    "level": "Central",
+    "benefits": "Financial assistance to build a pucca house",
+    "eligibility": "Eligible rural households without a pucca house",
+    "official_link": "https://pmayg.nic.in"
+  },
+  {
+    "id": 6,
+    "name": "Rythu Bandhu",
+    "category": "Farmers",
+    "level": "State",
+    "benefits": "Rs 10,000 per acre per year to farmers",
+    "eligibility": "Farmers owning agricultural land in Telangana",
+    "official_link": "https://rythubandhu.telangana.gov.in/"
+  }
+]
