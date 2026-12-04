@@ -64,3 +64,5 @@ schemes.append(new_scheme)
 with open("my_schemes.json","w",encoding="utf-8") as f:
     json.dump(schemes,f,ensure_ascii=False,indent=2)
 print("Saved",len(schemes),"schemes to my_schemes.json")
+
+print("JAI SREERAM")
